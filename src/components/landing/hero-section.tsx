@@ -13,7 +13,7 @@ export function HeroSection() {
       ></div>
       <div className="container relative mx-auto px-4 text-center">
         <p className="mb-4 font-semibold uppercase tracking-widest text-primary">
-          CYBERDAY ADAM GRÁFICA
+          CYBERMONDAY ADAM GRÁFICA
         </p>
         <h1 className="mb-6 text-4xl font-extrabold tracking-tight md:text-6xl">
           DETÉN LA PÉRDIDA DE VENTAS:
