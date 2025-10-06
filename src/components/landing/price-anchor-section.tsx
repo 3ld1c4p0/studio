@@ -64,7 +64,7 @@ export function PriceAnchorSection() {
                 </Link>
               </Button>
               <p className="mt-4 text-center text-xs text-muted-foreground">
-                Pago único. Acceso de por vida.
+                Pago Único. <span className="font-bold">Sin costos extras.</span>
               </p>
             </CardContent>
           </Card>
