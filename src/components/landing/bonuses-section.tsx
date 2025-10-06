@@ -1,5 +1,5 @@
 import { Card, CardContent, CardHeader, CardTitle } from '@/components/ui/card';
-import { Gift, Clock } from 'lucide-react';
+import { Gift, Clock, Star } from 'lucide-react';
 import { Badge } from '@/components/ui/badge';
 
 const bonuses = [
@@ -33,7 +33,7 @@ export function BonusesSection() {
           </div>
           <h2 className="mb-4 text-3xl font-bold md:text-4xl">
             ¡ESPERA, AÚN HAY MÁS! <br /> 3 Bonos GRATIS que{' '}
-            <span className="text-accent">Desaparecen a Medianoche</span>
+            <span className="text-accent">Potencian tus Resultados</span>
           </h2>
           <p className="mb-12 text-lg text-muted-foreground">
             Al adquirir el pack HOY, te llevas estas 3 herramientas de regalo,
@@ -45,7 +45,7 @@ export function BonusesSection() {
             <Card key={index} className="flex flex-col">
               <CardHeader>
                 <Badge className="w-fit bg-accent text-accent-foreground">
-                  GRATIS
+                  BONO EXCLUSIVO
                 </Badge>
                 <CardTitle className="mt-2 text-lg">{bonus.title}</CardTitle>
               </CardHeader>
@@ -58,9 +58,15 @@ export function BonusesSection() {
             </Card>
           ))}
         </div>
-        <div className="mt-12 flex items-center justify-center gap-2 text-center font-semibold text-accent">
-          <Clock className="h-5 w-5" />
-          <span>Oferta termina a la medianoche. ¡No te quedes fuera!</span>
+        <div className="mt-12 text-center">
+          <div className="flex justify-center">
+            {[...Array(5)].map((_, i) => (
+              <Star key={i} className="h-5 w-5 fill-yellow-400 text-yellow-400" />
+            ))}
+          </div>
+          <p className="mt-2 font-semibold italic text-muted-foreground">
+            "Una inversión que se paga sola. Los resultados fueron inmediatos." - Emprendedor Satisfecho
+          </p>
         </div>
       </div>
     </section>

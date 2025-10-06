@@ -6,6 +6,7 @@ import { BonusesSection } from '@/components/landing/bonuses-section';
 import { PriceAnchorSection } from '@/components/landing/price-anchor-section';
 import { FinalCTASection } from '@/components/landing/final-cta-section';
 import { Footer } from '@/components/landing/footer';
+import { FAQSection } from '@/components/landing/faq-section';
 
 export default function Home() {
   return (
@@ -17,6 +18,7 @@ export default function Home() {
         <ValuePillarsSection />
         <BonusesSection />
         <PriceAnchorSection />
+        <FAQSection />
         <FinalCTASection />
       </main>
       <Footer />
