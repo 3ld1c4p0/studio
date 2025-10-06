@@ -102,7 +102,7 @@ export default {
       animation: {
         'accordion-down': 'accordion-down 0.2s ease-out',
         'accordion-up': 'accordion-up 0.2s ease-out',
-        'button-pulse': 'button-pulse 2s infinite',
+        'button-pulse': 'button-pulse 3s infinite',
       },
     },
   },
