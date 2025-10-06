@@ -4,6 +4,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
+import { Logo } from '@/components/landing/logo';
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
@@ -27,7 +28,7 @@ export function Header() {
     >
       <div className="container mx-auto flex h-20 items-center justify-between px-4 md:px-6">
         <Link href="/" className="flex items-center space-x-2">
-          <span className="text-2xl font-bold text-primary">ADAM</span>
+          <Logo className="h-10 w-auto" />
         </Link>
         <Button
           asChild
