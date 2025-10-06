@@ -1,14 +1,14 @@
 import React from 'react';
 
-const LogoSvg = ({ className, alt }: { className?: string; alt?: string }) => (
+const LogoSvg = (props: React.SVGProps<SVGSVGElement>) => (
   <svg
-    className={className}
     width="200"
     height="40"
     viewBox="0 0 200 40"
     fill="none"
     xmlns="http://www.w3.org/2000/svg"
-    aria-label={alt}
+    aria-label="ADAM Gráfica - Estrategia, Diseño y Conversión Digital"
+    {...props}
   >
     <path
       d="M19.1671 3.5134C21.7821 3.5134 23.3671 4.5434 23.3671 7.2434V32.2034C23.3671 34.9034 21.7821 35.9334 19.1671 35.9334H5.49207C2.87707 35.9334 1.29207 34.9034 1.29207 32.2034V7.2434C1.29207 4.5434 2.87707 3.5134 5.49207 3.5134H19.1671Z"
@@ -46,10 +46,7 @@ const LogoSvg = ({ className, alt }: { className?: string; alt?: string }) => (
 export function Logo({ className }: { className?: string }) {
   return (
     <div className="adam-logo-container">
-      <LogoSvg
-        className={className}
-        alt="ADAM Gráfica - Estrategia, Diseño y Conversión Digital"
-      />
+      <LogoSvg className={className} />
     </div>
   );
 }
