@@ -1,3 +1,22 @@
 {
-  "placeholderImages": []
+  "placeholderImages": [
+    {
+      "id": "branding-pro",
+      "description": "A professional branding guide mockup.",
+      "imageUrl": "https://images.unsplash.com/photo-1758275682464-ddd906bf34fe?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxfHxicmFuZGluZyUyMGd1aWRlfGVufDB8fHx8MTc1OTcxNTcxM3ww&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "branding guide"
+    },
+    {
+      "id": "reels-templates",
+      "description": "Mockup of strategic reel templates on a phone.",
+      "imageUrl": "https://images.unsplash.com/photo-1579869847557-1f67382cc158?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwyfHxzb2NpYWwlMjBtZWRpYXxlbnwwfHx8fDE3NTk2OTI5NzV8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "social media"
+    },
+    {
+      "id": "landing-page-mockup",
+      "description": "A mockup of a high-converting landing page section.",
+      "imageUrl": "https://images.unsplash.com/photo-1558174685-430919a96c8d?crop=entropy&cs=tinysrgb&fit=max&fm=jpg&ixid=M3w3NDE5ODJ8MHwxfHNlYXJjaHwxMHx8d2Vic2l0ZSUyMG1vY2t1cHxlbnwwfHx8fDE3NTk2Njc0MTJ8MA&ixlib=rb-4.1.0&q=80&w=1080",
+      "imageHint": "website mockup"
+    }
+  ]
 }
