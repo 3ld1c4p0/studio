@@ -4,7 +4,7 @@ import { useState, useEffect } from 'react';
 import Link from 'next/link';
 import { Button } from '@/components/ui/button';
 import { cn } from '@/lib/utils';
-import { Logo } from '@/landing/logo.svg';
+import { Logo } from '@/components/landing/logo';
 
 export function Header() {
   const [isScrolled, setIsScrolled] = useState(false);
